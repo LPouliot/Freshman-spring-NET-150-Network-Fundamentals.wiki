@@ -1,2 +1,5 @@
 ## Week 1: Intro to Networking
 
+[Lab 1-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-1-1)
+
+***
