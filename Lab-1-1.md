@@ -9,7 +9,6 @@
 > ipconfig, ipconfig /all, traceroute, and nslookup are all used for this lab and were useful to complete it. 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
-> At first, nothing was working and multiple parts of the lab were blocked, but then I realized that I forgot to disable the private and public firewalls. Once that was fixed, then everything was working. 
+> At first, nothing was working and multiple parts of the lab were blocked, but then I realized that I forgot to disable the private and public firewalls. Once that was fixed, then everything was working. I enabled the firewall back once the lab was over. 
 
-**Record any useful information on the configuration of your VM**
 
