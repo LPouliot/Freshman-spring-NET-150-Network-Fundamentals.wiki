@@ -1,5 +1,11 @@
 # Lab 2-1 - Intro to Packet Tracer and Deploying/Pinging Devices
 
+## Goals: 
+
+Register for Cisco Network Academy account
+Deploy network devices in Packet Tracer
+Cable network devices together in Packet Tracer
+
 ## Notes in a GitHub: 
 
 **A brief (one-sentence) summary describing what you did in the lab.**
