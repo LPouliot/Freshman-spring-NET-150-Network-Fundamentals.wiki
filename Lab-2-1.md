@@ -2,9 +2,7 @@
 
 ## Goals: 
 
-Register for Cisco Network Academy account
-Deploy network devices in Packet Tracer
-Cable network devices together in Packet Tracer
+Register for Cisco Network Academy account, Deploy network devices in Packet Tracer, Cable network devices together in Packet Tracer
 
 ## Notes in a GitHub: 
 
