@@ -15,7 +15,7 @@ Register for Cisco Network Academy account, Deploy network devices in Packet Tra
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > 
 
-### Things to consider:
+## Things to consider:
 **How do you deploy workstations and switches in Packet Tracer?
 >
 **How do connect these devices with cables?
