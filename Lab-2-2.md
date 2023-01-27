@@ -15,7 +15,7 @@ Understand the role of MAC addresses in LAN communication, Observe ARP communica
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > 
 
-### Consider:
+### Things to Consider:
 
 **What is a MAC address and what are its components?
 >
