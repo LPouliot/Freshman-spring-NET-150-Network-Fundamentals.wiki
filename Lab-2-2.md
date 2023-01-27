@@ -14,3 +14,10 @@ Understand the role of MAC addresses in LAN communication, Observe ARP communica
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > 
+
+### Consider:
+
+What is a MAC address and what are its components?
+How to get a MAC address.
+What is Wireshark and how to use it. 
+How to find a protocol in Whireshark.
