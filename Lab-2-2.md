@@ -10,7 +10,7 @@ Understand the role of MAC addresses in LAN communication, Observe ARP communica
 > 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
-> 
+> The steps used today: I. Observe a simple capture - Ping the Default, II. Observe a simple capture - Ping outside LAN IP addresses
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > 
