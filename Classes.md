@@ -3,3 +3,8 @@
 [Lab 1-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-1-1)
 
 ***
+
+## Week 2: Creating and Observing LANs
+
+
+***
