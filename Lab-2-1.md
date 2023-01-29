@@ -16,11 +16,11 @@ Register for a Cisco Network Academy account, Deploy network devices in Packet T
 > The email that was sent to me from the program to create the packet tracer went right into spam, so don't forget to check spam just in case. Also read instructions carefully and do not try to rush through, or else things will make less sense. 
 
 ## Things to consider:
-**How do you deploy workstations and switches in Packet Tracer?
+**How do you deploy workstations and switches in Packet Tracer?**
 > The link above talks through the process of deploying workstations and switches 
 
-**How do connect these devices with cables?
+**How do connect these devices with cables?**
 > There is a cabling system in the program that allows you to select the type of cable needed. A Copper Cross-Over cable has been used in this lab.
 
-**How do you access the command-line terminal on a Packet Tracer PC?
+**How do you access the command-line terminal on a Packet Tracer PC?**
 > Yes it is possible. Go back to the PC0 window (Or any PC), click on the Desktop tab, and then click the 'Command Prompt' button
