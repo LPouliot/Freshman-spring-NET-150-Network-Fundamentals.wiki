@@ -20,3 +20,4 @@
 
 [Lab 3-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-3-1)
 
+[Lab 3-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-3-2)
