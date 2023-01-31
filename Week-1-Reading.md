@@ -45,13 +45,17 @@ networks.
 * **session layer:** Provides the control functions necessary to establish, manage, and terminate the connections
 * **presentation layer:** Accepts and structures the messages for the application
 * **application layer:** Interacts with application programs that incorporate  a communication component such as your Internet browser and email
-* **CSMA/CD:** 
-* frame
-* network interface card
-* (NIC)
-* MAC address
-* organizationally unique
-* identifier (OUI)
+* **CSMA/CD:** The Ethernet LAN media access method, carrier sense multiple access with collision detection
+* **frame:** Provides grouping of the information for transmission
+
+![Screenshot_20230130_103837](https://user-images.githubusercontent.com/113251856/215657006-8bf0f88d-89f2-4521-831b-486bfe4e8e64.png)
+
+
+* **network interface card:** The electronic hardware used to interface the computer to the network
+* **(NIC):** Network Interface Card
+* **MAC address:** A unique 6-byte address assigned by the vendor of the network interface card. Ex: 00:00:5e:00:53:af
+* **Organizationally unique identifier:** The first 3 bytes of the MAC address that identifies the manufacturer of the network hardware
+- **(OUI):** Organizationally unique identifier
 * Ethernet, physical, hardware, or adapter address
 * ipconfig /all
 * IANA
