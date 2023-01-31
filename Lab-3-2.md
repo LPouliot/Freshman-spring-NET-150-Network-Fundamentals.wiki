@@ -18,3 +18,8 @@ Observe the impact on layer 2 headers (MAC Addresses) as packets cross from one 
 > 
 
 ## Things to Consider:
+**Make sure you understand ARP**
+> 
+
+**Make sure you know how to capture a packet and how to look through network traffic. **
+> 
