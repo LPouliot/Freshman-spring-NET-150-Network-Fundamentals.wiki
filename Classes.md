@@ -18,3 +18,5 @@
 
 ## Week 3: LANs and ARP
 
+[Lab 3-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-3-1)
+
