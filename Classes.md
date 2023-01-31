@@ -15,3 +15,6 @@
 [Week 1 Reading](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Week-1-Reading)
 
 ***
+
+## Week 3: LANs and ARP
+
