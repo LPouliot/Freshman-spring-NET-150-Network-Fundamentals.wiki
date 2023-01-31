@@ -56,48 +56,54 @@ networks.
 * **MAC address:** A unique 6-byte address assigned by the vendor of the network interface card. Ex: 00:00:5e:00:53:af
 * **Organizationally unique identifier:** The first 3 bytes of the MAC address that identifies the manufacturer of the network hardware
 - **(OUI):** Organizationally unique identifier
-* Ethernet, physical, hardware, or adapter address
-* ipconfig /all
-* IANA
-* IP address
-* network number
-* host number
-* host address
-* ISP
-* private addresses
-* intranet
-* IP internetwork
-* TCP/IP
-* wired network
-* wireless network
-* Wi-Fi
-* wireless router
-* range extender
-* hotspots
-* Service Set Identifier
-* (SSID)
-* firewall protection
-* Stateful Packet Inspection
-* (SPI)
-* virtual private network
-* (VPN)
-* Network Address
-* Translation (NAT)
-* overloading
-* Port Address Translation
-* (PAT)
-* CAT6 (category 6)
-* RJ-45
-* Mbps
-* numerics
-* ports
-* crossover
-* straight-through
-* uplink port
-* link light
-* link integrity test
-* link pulses
-* ping
-* Internet Control Message
-* Protocol (ICMP)
-* ipconfig
+* **Ethernet, physical, hardware, or adapter address:** Other names for the MAC address
+* **ipconfig /all:** Enables the MAC address information to be displayed from the command prompt
+* **IANA:** The agency that assigns IP addresses to computer networks
+* **IP address:** Unique 32-bit address that identifies on which network the computer is located as well as differentiates the computer from all other devices on the same network
+* **network number:** The portion of the IP address that defines which network the IP packet is originating from or being delivered to
+* **host number:** The portion of the IP address that defines the location of the networking device connected to the network; also called the host address
+* **host address:** Same as host number
+* **ISP:** Internet service provider
+* **private addresses:** IP addresses set aside for use in private intranets
+* **intranet:** An internal network that provides file and resource sharing but is not accessed from the Internet
+* **IP internetwork:** A network that uses IP addressing for identifying devices connected to the network
+* **TCP/IP:** Transmission Control Protocol/Internet Protocol, the protocol suite used for internetworks such as the Internet
+* **wired network:** Uses cables and connectors to establish the network connection
+* **wireless network:** Uses radio signals to establish the network connection
+* **Wi-Fi:** Wi-Fi Alliance—an organization that tests and certifies wireless equipment for compliance with the 802.11x standards
+* **wireless router:** Device used to interconnect wireless networking devices and give access to wired devices and establish the broadband Internet connection to the ISP
+* **range extender:** Device that relays the wireless signals from an access point or wireless router into areas with a weak signal or no signal at all
+* **hotspots:** A limited geographic area that provides wireless access for the public
+* **Service Set Identifier:**  Name that is used to identify your wireless network and is used by your access point or wireless router to establish an association
+* **(SSID):** Service Set Identifier
+* **firewall protection:** Used to prevent unauthorized access to your network
+* **Stateful Packet Inspection:** Type of firewall that inspects incoming data packets to make sure they correspond to an outgoing request
+* **(SPI):** Stateful Packet Inspection
+* **virtual private network:** Establishes a secure network connection and is a way to protect your LAN’s data from being observed by outsiders
+* **(VPN):** Virtual private network
+* **Network Address Translation:** Translates the private IP address to a public address for routing over the Internet
+* **(NAT):** Network Address Translation
+* **overloading:** Where NAT translates the home network’s private IP addresses to a single public IP address
+* **Port Address Translation:** A port number is tracked with the client computer’s private address when translating to a public address
+* **(PAT):** Port Address Translation
+* **CAT6 (category 6):** Twisted-pair cables capable of carrying up to 1000Mbps (1 gigabit) of data up to a length of 100 meters
+* **RJ-45:**  The 8-pin modular connector used with CAT6/5e/5 cable
+* **Mbps:** Megabitsper second 
+
+![Screenshot_20230130_110711](https://user-images.githubusercontent.com/113251856/215660517-34f37744-c936-4a9b-a0c4-d9cc7cc8dc3d.png)
+
+* **numerics:** A numerical representation. Ex: 10Base2 
+* **ports:** The interface for the networking devices
+* **crossover:** Transmit and receive signal pairs are crossed to properly align the transmit signal on one device with the received signal on the other device
+* **straight-through:** Transmit and receive signal pairs are aligned end-to-end
+* **uplink port:** Allows the connection of a switch to another r switch without having to use a crossover cable
+
+![Screenshot_20230130_111107](https://user-images.githubusercontent.com/113251856/215660986-575deb6e-857d-4234-98dc-f684a561433a.png)
+
+* **link light:** Indicates that the transmit and receive pairs are properly aligned
+* **link integrity test:** Protocol used to verify that a communication link between two Ethernet devices has been established
+* **link pulses:** Sent by each of the connected devices via the twisted-pair cables when data is not being transmitted to indicate that the link is still up
+* **ping:** Commandused to test that a device on the network is reachable
+* **Internet Control Message Protocol:** The ICMP protocol verifies that messages are being delivered.
+* **(ICMP):** Internet Control Message Protocol
+* **ipconfig:** Commandused to display the computer’s address
