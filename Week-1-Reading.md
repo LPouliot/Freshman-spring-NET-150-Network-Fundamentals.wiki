@@ -35,6 +35,7 @@ networks.
 
 * **OSI:** Open system interconnect 
 * **OSI model:** The seven layers describing network functions
+
 ![Screenshot_20230130_102458](https://user-images.githubusercontent.com/113251856/215655239-5ca51306-a649-43ce-85e5-feb3dadf05c0.png)
 
 * physical layer
