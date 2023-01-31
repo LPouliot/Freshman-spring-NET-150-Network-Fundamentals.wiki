@@ -113,16 +113,29 @@ Summary:
 This chapter introduced the basic concepts of computer networking. The technologies and techniques for assembling a computer network using the Ethernet protocol have been presented. The student should now understand the following major
 topics:
 > The various LAN topologies
+
 > The concept of CSMA/CD in the Ethernet protocol
+
 > The structure of the Ethernet frame
+
 > The purpose of the network interface card
+
 > The purpose of the MAC address
+
 > How to determine the MAC address for a computer
+
 > The purpose and structure of the IP address
+
 > The concept of private IP addresses
+
 > The OSI Model
+
 > The network topologies and technologies used to implement twisted-pair computer networks
+
 > How to configure and verify a computer’s IP address
+
 > How to configure a home network and an office LAN
+
 > The purpose of the link light
+
 > The purpose of using ping to test a network connection
