@@ -12,4 +12,6 @@
 
 [Lab 2-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-2-2)
 
+[Week 1 Reading](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Week-1-Reading)
+
 ***
