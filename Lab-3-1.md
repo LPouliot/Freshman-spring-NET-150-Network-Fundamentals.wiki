@@ -3,7 +3,7 @@
 ## Goals: 
 Understand how ARP is used between hosts on a LAN,
 Recognize the basic flow of ARP,
-Identify the role of broadcasts with ARP,
+Identify the role of broadcasts with ARP
 
 ## Notes in a GitHub: 
 
