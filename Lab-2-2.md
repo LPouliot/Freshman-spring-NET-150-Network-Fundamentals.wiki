@@ -26,5 +26,5 @@ Understand the role of MAC addresses in LAN communication, Observe ARP communica
 **What is Wireshark and how to use it.**
 > Wireshark is a network protocol analyzer or an application that captures packets from a network connection. It can share the conversation between multiple devices and what was in between those conversations.  
 
-**How to find a protocol in Whireshark.
+**How to find a protocol in Whireshark.**
 > Type the protocol name in the display filter toolbar of the Wireshark window and press enter to apply the filter.
