@@ -12,9 +12,13 @@ Identify the role of broadcasts with ARP
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
 > adding Sudo for a command really helps! sudo arp -d 192.168.3.193.  
+
 > ip route show (default gateway command) 192.168.3.250 (The default gateway)
+
 > **The address resolution protocol**, or ARP, connects an always-changing IP address to a fixed media access (MAC) address. A directory holds a detailed map of both IP addresses and MAC addresses.
+
 > Use arp in Wireshark to filter it out
+
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > ARP only works on LAN and in Layer two. It will not be able to catch google since it is out of LAN
 
