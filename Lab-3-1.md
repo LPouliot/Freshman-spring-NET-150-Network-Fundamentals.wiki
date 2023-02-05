@@ -11,6 +11,8 @@ Identify the role of broadcasts with ARP
 > 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
+> adding Sudo for a command really helps! sudo arp -d 192.168.3.193.  
+> ip route show (default gateway command) 192.168.3.250 (The default gateway)
 > 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
