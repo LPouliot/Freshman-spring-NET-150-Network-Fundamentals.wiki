@@ -16,7 +16,9 @@ Observe the impact on layer 2 headers (MAC Addresses) as packets cross from one 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > Don't forget to use Sudo when it is needed
+
 > Rember the layers of an OSI model
+
 > Google cannot be ARPed because it is outside of an LAN
 
 ## Things to Consider:
