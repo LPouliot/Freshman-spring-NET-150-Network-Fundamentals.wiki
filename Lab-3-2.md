@@ -12,6 +12,7 @@ Observe the impact on layer 2 headers (MAC Addresses) as packets cross from one 
 > 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
+> IMCP- Internet Control Message Protocol, Network Layer- operates at the network layer (layer 3) it tests packets to see if they are connected (like a fancy way of saying ping)
 > 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
