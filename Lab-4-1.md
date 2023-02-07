@@ -12,7 +12,8 @@ In this lab, you will use Packet Tracer to simulate a small network consisting o
 ## Notes in a GitHub: 
 
 **A brief (one-sentence) summary describing what you did in the lab.**
-> 
+
+> Packet Tracer was used to simulate a small network with four computers and then a connection was manually created then checked. 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
 
@@ -24,8 +25,10 @@ In this lab, you will use Packet Tracer to simulate a small network consisting o
 
 > Photo above is from the switch's command line interface to help with MAC addresses
 
-> 
+> show mac-address-table (command on the switch to see if computers are connected)
+
+> Arp -a, to show all MAC addresses of the computers that have connected. (Like a history bar)
 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
-> 
+> My friend had a bit of trouble with the lab but it was because she was using the wrong switch. A quick reset fixed everything 
