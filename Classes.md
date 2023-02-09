@@ -25,3 +25,5 @@
 [Week 3 Reading](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Week-3-Reading)
 
 ***
+
+## Week 4: Interconnecting LANs
