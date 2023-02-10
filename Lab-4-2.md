@@ -13,7 +13,7 @@ Recognize the role of the default gateway
 > 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
-> 
+> Don't forget to double-check
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > 
