@@ -22,10 +22,17 @@ Recognize the role of the default gateway
 ## Things to Consider:
 
 **How do you set the gateway address on a workstation in Packet Tracer?**
+
 > For a PC, choose the Config tab and then choose 'Settings' in the left-hand menu. You can enter the gateway IP in the 'Gateway' field (make sure the 'Static' button above it is selected)
+
 **How do you set the IP and subnet mask on different interfaces of a multilayer switch?**
+
 > PC is connected to on the multilayer switch to match the gateway IP we just defined, since this switch also has layer 3 routing capabilities and will serve as the gateway for all three machines. Click on the multilayer switch, choose the Config tab in the window that appears, and then pick the FastEthernet interface that you want to configure.
+
 **How do you enter simulation mode in Packet Tracer?**
+
 > There was a button on the bottom right called simulation mode. To start it, click the play button
+
 **How do you set which types of packets you want to see in Simulation Mode?**
+
 > The IMCP packet, which can be setup using edit filters
