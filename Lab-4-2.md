@@ -10,13 +10,14 @@ Recognize the role of the default gateway
 ## Notes in a GitHub: 
 
 **A brief (one-sentence) summary describing what you did in the lab.**
-> 
+> In this lab, we focused on making a routed network and making sure all of the devices were connected using a Multilayer Switch 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
-> Don't forget to double-check
-
+> Don't forget to double-check which IP address is being used. If it doesn't work check the other ones. Make sure the devices have the correct IP addresses 
+ 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
-> 
+> There weren't too many issues except for the time I used the wrong IP address
+> Had to take a few attempts to make the simulation work, just keep trying!
 
 ## Things to Consider:
 
