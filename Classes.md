@@ -34,6 +34,7 @@
 
 [Lab 4-3](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-4-3)
 
+[Week 3 Reading](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Week-3-Reading)
 ***
 
 ## Week 5: Principles of Routed Networks
