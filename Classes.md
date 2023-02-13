@@ -29,3 +29,11 @@
 ## Week 4: Interconnecting LANs
 
 [Lab 4-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-4-1)
+
+[Lab 4-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-4-2)
+
+[Lab 4-3](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-4-3)
+
+***
+
+## Week 5: Principles of Routed Networks
