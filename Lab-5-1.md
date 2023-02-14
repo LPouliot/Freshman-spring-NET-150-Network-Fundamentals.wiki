@@ -19,3 +19,6 @@ Recognize the role of the default gateway
 > 
 
 ## Things to Consider:
+
+**How did you connect to a router?**
+> 
