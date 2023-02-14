@@ -18,7 +18,7 @@ Recognize the role of the default gateway
 > Look at the Google Docs in Lab 5-1 to see a chart! 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
-> 
+> When the computers are connecting to a different switch/router, reset the Gateway IPs
 
 ## Things to Consider:
 
