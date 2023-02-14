@@ -13,7 +13,8 @@ Recognize the role of the default gateway
 > 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
->
+> I used Lab 4-2 to use the IP addresses already made there and added more because this lab used more computers.
+> Look at the Google Docs in Lab 5-1 to see a chart! 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > 
