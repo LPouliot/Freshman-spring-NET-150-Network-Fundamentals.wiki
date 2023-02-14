@@ -15,7 +15,11 @@ Recognize the role of the default gateway
 **Any commands or instructions that you found useful and will need to use again in the future.**
 > I used Lab 4-2 to use the IP addresses already made there and added more because this lab used more computers.
 
+> Remember: Default Gateways on the computers go into the ports inside the router 
+
 > Look at the Google Docs in Lab 5-1 to see a chart! 
+
+> Use the lightning bolt in the wire section to automatically pick the right cable if everything is set up but nothing is connecting 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > When the computers are connecting to a different switch/router, reset the Gateway IPs
