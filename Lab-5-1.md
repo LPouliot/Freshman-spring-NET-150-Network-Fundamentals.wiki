@@ -25,6 +25,11 @@ Recognize the role of the default gateway
 > When the computers are connecting to a different switch/router, reset the Gateway IPs
 
 > Look at the chart- because the **IP addresses and Gateway IP** are a bit different because they belong to different LANS. All of the devices in the LANS need to have the same Gateway IP and semi-same IP (The cart is helpful!)
+
+> Pinging other devices can find out where the problem is, Traceroute can work too 
+
+> Switches go in Ethernet0/0, uses Gateway IP to connect to the router (Do not forget!)
+
 ## Things to Consider:
 
 **How did you connect to a router?**
