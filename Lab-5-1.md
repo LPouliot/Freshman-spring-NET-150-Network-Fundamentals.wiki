@@ -24,7 +24,7 @@ Recognize the role of the default gateway
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 > When the computers are connecting to a different switch/router, reset the Gateway IPs
 
-> Look at the chart- because the **IP addresses and Gateway IP** are a bit different because they belong to different LANS (Apparently they all have to be the same except the last two numbers)
+> Look at the chart- because the **IP addresses** are a bit different because they belong to different LANS (Apparently they all have to be the same except the last two numbers)
 
 ## Things to Consider:
 
