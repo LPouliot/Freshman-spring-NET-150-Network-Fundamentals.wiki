@@ -1,7 +1,8 @@
-# Lab 6-2 - 
+# Lab 6-2 - Classful Subnetting - Packet Tracer
 
 ## Goals: 
 
+We will use Packet Tracer to Model our /27 networks from scratch (no starter file).  We will introduce how to add a new module to your router as well as use both serial links and RIP to allow routers to communicate their routes with one another.
 
 ## Notes in a GitHub: 
 
