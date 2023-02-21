@@ -10,7 +10,7 @@ Recognize the role of the default gateway
 ## Notes in a GitHub: 
 
 **A brief (one-sentence) summary describing what you did in the lab.**
-> 
+> In this lab, we configured a network with multiple LANs and used a router to ping one device from one LAN to a device in another LAN
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
 > I used Lab 4-2 to use the IP addresses already made there and added more because this lab used more computers.
