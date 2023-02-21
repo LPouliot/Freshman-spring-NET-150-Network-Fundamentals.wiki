@@ -8,4 +8,4 @@
 > [VLSM-Table](https://champlain.instructure.com/courses/2027978/files/255252859?module_item_id=94869301)
 
 ### **IPv4**
-> [IPv4](https://docs.google.com/document/d/1XmZ4d9B6z5M5E8OWuPVO1TBhqltzAaWe/edit)
+> [Subnetting Table](https://docs.google.com/document/d/1XmZ4d9B6z5M5E8OWuPVO1TBhqltzAaWe/edit)
