@@ -2,6 +2,7 @@
 
 ## Goals: 
 
+Complete the chart on subnets.
 
 ## Notes in a GitHub: 
 
