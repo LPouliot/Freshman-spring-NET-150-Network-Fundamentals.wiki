@@ -14,7 +14,8 @@ North American Divisions:
 > Sales is the largest division with a host requirement of 1200
 > HR needs 10 hosts  
 
-Accounting will need space for 24 hosts (note gateways are part of this number too)
+Accounting will need space for:
+> 24 hosts (note gateways are part of this number too)
 
 ## Notes in a GitHub: 
 
