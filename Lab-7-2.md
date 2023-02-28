@@ -20,7 +20,7 @@ North American Divisions:
 ## Notes in a GitHub: 
 
 **A brief (one-sentence) summary describing what you did in the lab.**
->  We created a new network with subnetting (still very confusing) but we are going to try and make sense of it
+>  
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
 > [Google Sheets](https://docs.google.com/spreadsheets/d/1346eTLvbMpXSdHGDP-UwFZgMjouKZdCDdQYO3wxZyGs/edit#gid=0)
