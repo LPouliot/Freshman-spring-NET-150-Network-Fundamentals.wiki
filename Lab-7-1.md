@@ -25,9 +25,20 @@ Accounting will need space for:
 >  We created a new network with subnetting (still very confusing) but we are going to try and make sense of it
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
-> 
+> [Google Sheets](https://docs.google.com/spreadsheets/d/1346eTLvbMpXSdHGDP-UwFZgMjouKZdCDdQYO3wxZyGs/edit#gid=0)
+
+> [Subnetting Explained](https://champlain.instructure.com/courses/2027978/pages/subnetting-explained?module_item_id=94869287) 
+
+> [Example of Google Sheets](https://drive.google.com/file/d/1OQB-hNl4Rd5i_nGaxCwFAGJGfFr3bMmV/view )
+
+> [Steps for the Lab](https://drive.google.com/file/d/15adaXaKvXGiJ-XzcvJSOEt4ei-ykf8yp/view) 
+
+> [Savannah's Notes (Ch.6)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
->
+> It was still pretty confusing so some of my friends helped with the process 
+
+> Look back at resources!! 
 
 ## Things to Consider:
+> [Subnetting Practice ](https://subnetipv4.com/)
