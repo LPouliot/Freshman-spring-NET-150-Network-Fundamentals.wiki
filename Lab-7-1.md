@@ -15,7 +15,9 @@ North American Divisions:
 > HR needs 10 hosts  
 
 Accounting will need space for:
-> 24 hosts (note gateways are part of this number too)
+> 24 hosts 
+
+**(note gateways are part of this number too)**
 
 ## Notes in a GitHub: 
 
