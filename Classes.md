@@ -50,6 +50,12 @@
 
 [Lab 6-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-6-1)
 
-[Week 6-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-6-2)
+[Lab 6-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-6-2)
 
 [Week 6 Reading](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Week-6-Subnet-&-IPv4)
+***
+
+## Week 7: Basic Subnetting (Midterm Preparation)
+
+
+
