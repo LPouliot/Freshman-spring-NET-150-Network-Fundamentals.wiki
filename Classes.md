@@ -57,5 +57,5 @@
 
 ## Week 7: Basic Subnetting (Midterm Preparation)
 
-
+[Lab 7-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-7-1)
 
