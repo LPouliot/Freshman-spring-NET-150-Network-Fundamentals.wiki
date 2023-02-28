@@ -27,10 +27,8 @@ North American Divisions:
 
 > [Subnetting Explained](https://champlain.instructure.com/courses/2027978/pages/subnetting-explained?module_item_id=94869287) 
 
-> [Example of Google Sheets](https://drive.google.com/file/d/1OQB-hNl4Rd5i_nGaxCwFAGJGfFr3bMmV/view )
+> [Example of Google Sheets](https://drive.google.com/file/d/1OQB-hNl4Rd5i_nGaxCwFAGJGfFr3bMmV/view ) 
 
-> [Steps for the Lab](https://drive.google.com/file/d/15adaXaKvXGiJ-XzcvJSOEt4ei-ykf8yp/view) 
-
-> [Savannah's Notes (Ch.6)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
+> [Savannah's Notes (Ch.7)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
