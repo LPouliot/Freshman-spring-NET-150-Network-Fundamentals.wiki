@@ -2,15 +2,19 @@
 
 ## Goals: 
 
-Background: 
+Background:
 > PPC uses the private class B space of 172.16.0.0/16.  Currently all hosts are on the same network which is causing hate and discontent due to network performance impacts (hence, the sacking of Henry).  Here is some information which may help you in designing your subnet scheme.
 
 Mumbai Divisions:
 > Manufacturing will need 612 hosts
+
 > Engineering will need 31 hosts
-> North American Divisions
+
+North American Divisions:
 > Sales is the largest division with a host requirement of 1200
+
 > HR needs 10 hosts  (Originally was 15, changed to match video!)
+
 > Accounting will need space for 24 hosts (note gateways are part of this number too)
 
 ## Notes in a GitHub: 
