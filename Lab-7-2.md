@@ -31,4 +31,8 @@ North American Divisions:
 
 > [Savannah's Notes (Ch.7)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
+> Variable Length Subnet Mask (VLSM): a subnet -- a segmented piece of a larger network -- design strategy where all subnet masks can have varying sizes. This process of "subnetting subnets" enables network engineers to use multiple masks for different subnets of a single class A, B or C network.
+
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
+
+> There was a problem having the devices ping each other despite having everything correct. There is an email from Ginter on some of the possible solutions [Here](https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzGrcrnmqJDMdcDNGzCpNBfmvnGd)
