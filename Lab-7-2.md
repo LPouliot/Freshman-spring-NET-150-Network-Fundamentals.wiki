@@ -36,3 +36,5 @@ North American Divisions:
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
 
 > There was a problem having the devices ping each other despite having everything correct. There is an email from Ginter on some of the possible solutions [Here](https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox/FMfcgzGrcrnmqJDMdcDNGzCpNBfmvnGd)
+
+> Make sure to carefully check there are no errors. There was a tiny error with the IP addresses that was throwing off the deliverables and making pings fail. 
