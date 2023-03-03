@@ -64,3 +64,6 @@
 [Week 6 Reading](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Week-6-Subnet-&-IPv4)
 
 **[Mind Map! ](https://miro.com/app/board/uXjVPmuqXZk=/)**
+***
+
+## Week 8: TraceRoute and Mid-Term
