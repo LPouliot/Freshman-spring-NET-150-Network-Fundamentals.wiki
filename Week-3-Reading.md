@@ -1,5 +1,7 @@
 ## Chapter Five: INTERCONNECTING THE LANS
 
+## [Chapter Link](https://champlain.instructure.com/courses/2027978/files/255253319?module_item_id=94869185)
+
 Key Terms:
 
 * **campus network:** A collection of two or more interconnected LANs in a limited geographic area
