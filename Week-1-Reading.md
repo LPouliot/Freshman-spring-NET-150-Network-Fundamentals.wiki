@@ -1,5 +1,7 @@
 ## Chapter One: INTRODUCTION TO COMPUTER NETWORKS
 
+## [Chapter Link](https://champlain.instructure.com/courses/2027978/files/255253319?module_item_id=94869185)
+
 Key Terms:
 
 * **local area network (LAN):** which is a network of users that share computer resources in a
