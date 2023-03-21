@@ -80,4 +80,14 @@
 ## Week 9: Static Routing
 
 
+### Lecture Material
+[Routing Protocols](https://docs.google.com/document/d/1BuqBHdl4HU-2GqmbkVVlpi_g0687mX-7c70nXPJKc-c/edit)
 
+[Why Static Routes](https://www.youtube.com/watch?v=QSfRSwGytos)
+
+[Let's Build a Static Route](https://www.youtube.com/watch?v=aRvLy2EpcnE)
+
+[Cisco Static Routes](https://www.youtube.com/watch?v=9OWNKA0_YNg)
+
+[Configure Static Routes in Packet Tracer](https://www.youtube.com/watch?v=iGTMbUGgaKU)
+***
