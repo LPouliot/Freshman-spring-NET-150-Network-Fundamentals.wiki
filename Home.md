@@ -6,4 +6,3 @@
 ## Google Notes during class:
 
 [NET-150-01 Notes](https://docs.google.com/document/d/1juaFjZ1cWRan2MavZS8jOEMm8LGKjdCV6bbz1q2BbeM/edit?usp=sharing)
-***
