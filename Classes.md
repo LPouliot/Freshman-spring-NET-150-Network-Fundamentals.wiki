@@ -79,6 +79,7 @@
 
 ## Week 9: Static Routing
 
+[Lab 9-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-9-1)
 
 ### Lecture Material
 [Routing Protocols](https://docs.google.com/document/d/1BuqBHdl4HU-2GqmbkVVlpi_g0687mX-7c70nXPJKc-c/edit)
