@@ -29,6 +29,23 @@ Create the below network with the following criteria.
 
 > Turn on Router ports manually!
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f6469cd3-7fff-46b4-ea23-5525f5a9e412"><div dir="ltr" style="margin-left:-49.5pt;" align="left">
+
+Name | Network Address | Subnet Mask | Lowest Useable IP | Highest Useable IP | Broadcast Address | IP for Default Router
+-- | -- | -- | -- | -- | -- | --
+Network 3 | 192.168.3.0 | 255.255.255.0 | 192.168.3.1 | 192.168.3.254 | 192.168.3.255 | 192.168.3.1
+Network 2 | 192.168.2.0 | 255.255.255.0 | 192.168.2.1 | 192.168.2.254 | 192.168.2.255 | 192.168.2.1
+Network 1 | 192.168.1.0 | 255.255.255.0 | 192.168.1.1 | 192.168.1.254 | 192.168.1.255 | 192.168.1.1
+Test/Net0 | 192.168.0.0 | 255.255.255.0 | 192.168.0.1 | 192.168.0.254 | 192.168.0.255 | 192.168.0.1
+R1/R2 | 192.168.10.0 | 255.255.255.252 | 192.168.10.1 | 192.168.10.2 | 192.168.10.3 | Point-to-Point
+R2/R3 | 192.168.10.4 | 255.255.255.252 | 192.168.10.5 | 192.168.10.6 | 192.168.10.7 | Point-to-Point
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
 > [Savannah's Notes (Ch.7)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
 
