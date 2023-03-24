@@ -8,11 +8,11 @@
 
 > [Midterm Notes](https://docs.google.com/document/d/1bfMGBFjcMlg8VoF8qrJbnA7CB-1mJSzeKXVqpWDUnsE/edit#)
 
-> [7 sec subnetting](https://champlain.instructure.com/courses/2027978/pages/7-sec-subnetting?module_item_id=94869297)
-
 > [Subnetting Explained](https://champlain.instructure.com/courses/2027978/pages/subnetting-explained?module_item_id=94869287)
 
 > [VLSM-Table](https://champlain.instructure.com/courses/2027978/files/255252859?module_item_id=94869301)
+
+> [Subnetting Examples ](https://drive.google.com/drive/folders/14n1Hrfe8InWho83LzAEKzCSdq9xSWq8a)
 
 ### **IPv4**
 > [Subnetting Table](https://docs.google.com/document/d/1XmZ4d9B6z5M5E8OWuPVO1TBhqltzAaWe/edit)
