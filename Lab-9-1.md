@@ -20,7 +20,7 @@ Create the below network with the following criteria.
 ## Notes in a GitHub: 
 
 **A brief (one-sentence) summary describing what you did in the lab.**
->  
+>  We created a bunch of networks and connected them through Static Routing, then the devices were pinged to check the connection. 
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
 
@@ -65,3 +65,5 @@ R2/R3 | 192.168.10.4 | 255.255.255.252 | 192.168.10.5 | 192.168.10.6 | 192.168.1
 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.**
+
+> Most of the problems have been applied above to try and solve them, but remember how to use Static Routing and apply Router hops. I had trouble trying to remember how the routing hops worked. 
