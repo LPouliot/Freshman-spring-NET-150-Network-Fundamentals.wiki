@@ -46,6 +46,10 @@ R2/R3 | 192.168.10.4 | 255.255.255.252 | 192.168.10.5 | 192.168.10.6 | 192.168.1
 </body>
 </html>
 
+> Manually add this to the Router to get more ports
+![image](https://user-images.githubusercontent.com/113251856/227556891-2e64984f-6f5c-41c3-a560-eeb6f73f2702.png)
+
+
 > [Savannah's Notes (Ch.7)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
 
