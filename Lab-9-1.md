@@ -29,6 +29,9 @@ Create the below network with the following criteria.
 
 > Turn on Router ports manually!
 
+> 
+![image](https://user-images.githubusercontent.com/113251856/227561521-111f0e83-3088-4ce9-8d30-3bcff8cecf0d.png)
+
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f6469cd3-7fff-46b4-ea23-5525f5a9e412"><div dir="ltr" style="margin-left:-49.5pt;" align="left">
