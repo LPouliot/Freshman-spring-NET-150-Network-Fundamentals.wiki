@@ -23,7 +23,7 @@ Create the below network with the following criteria.
 >  
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
->  
+> Step-by-Step Process 
 
 > [Savannah's Notes (Ch.7)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
