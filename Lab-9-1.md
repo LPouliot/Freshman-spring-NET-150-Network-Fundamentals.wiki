@@ -27,6 +27,10 @@ Create the below network with the following criteria.
 
 > Router > Config > Static (Apply the router hops)
 
+> Change clockwork to 64000
+![image](https://user-images.githubusercontent.com/113251856/227562496-b88a554f-417d-45c5-82de-d49bcf80386f.png)
+
+
 > Turn on Router ports manually!
 
 > 
