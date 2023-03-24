@@ -27,6 +27,8 @@ Create the below network with the following criteria.
 
 > Router > Config > Static (Apply the router hops)
 
+> Turn on Router ports manually!
+
 > [Savannah's Notes (Ch.7)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
 
