@@ -23,6 +23,9 @@ Create the below network with the following criteria.
 >  
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
+
+> Routers use the lowest usable IP
+
 > Step-by-Step Process: Follow the photo to create the set-up through packet tracer
 
 > Router > Config > Static (Apply the router hops)
