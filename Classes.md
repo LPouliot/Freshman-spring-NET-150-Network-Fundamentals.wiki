@@ -97,6 +97,17 @@
 
 [Lab 10-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-10-1)
 
+[Lab 10-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-10-2)
+
+### Lecture Material
+
+[ Routing Protocols](https://docs.google.com/document/d/1BuqBHdl4HU-2GqmbkVVlpi_g0687mX-7c70nXPJKc-c/edit)
+
+[ Intro to Dynamic Routing](https://www.youtube.com/watch?v=h9RjHPeDBC0)
+
+[ Distance Vector Routing](https://www.youtube.com/watch?v=j65FxGtYPvY)
+
+[Link State Routing](https://www.youtube.com/watch?v=E1rrL2Qnn6g)
 ***
 
 ## Week 11: VLANs
