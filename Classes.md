@@ -95,6 +95,8 @@
 
 ## Week 10: Dynamic Routing
 
+[Lab 10-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-10-1)
+
 ***
 
 ## Week 11: VLANs
