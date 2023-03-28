@@ -92,3 +92,25 @@
 
 [Configure Static Routes in Packet Tracer](https://www.youtube.com/watch?v=iGTMbUGgaKU)
 ***
+
+## Week 10: Dynamic Routing
+
+***
+
+## Week 11: VLANs
+
+***
+
+## Week 12: WLANs
+
+***
+
+## Week 13: Network Security 11/21 - 11/27
+
+***
+
+## Week 14: Network Troubleshooting 11/28 - 12/04
+
+***
+
+## Week 15: Final Exam
