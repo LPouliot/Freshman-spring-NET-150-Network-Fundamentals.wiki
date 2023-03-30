@@ -62,6 +62,7 @@ R2/R3 | 192.168.10.4 | 255.255.255.252 | 192.168.10.5 | 192.168.10.6 | 192.168.1
 
 > To try and avoid some errors with switch ports connection, try this
 ![image](https://user-images.githubusercontent.com/113251856/228701301-97d40d25-c61d-4fe2-bea0-cc8051b6dca7.png)
+![image](https://user-images.githubusercontent.com/113251856/228911784-daad35a5-10e9-430c-b6b3-fc8701097922.png)
 
 
 
