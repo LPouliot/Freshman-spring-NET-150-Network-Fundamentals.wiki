@@ -24,6 +24,8 @@ Create the below network with the following criteria.
 
 **Any commands or instructions that you found useful and will need to use again in the future.**
 
+> Make sure to include the gateways into the pcs!
+
 > Routers use the lowest usable IP
 
 > Step-by-Step Process: Follow the photo to create the set-up through packet tracer
@@ -64,7 +66,6 @@ R2/R3 | 192.168.10.4 | 255.255.255.252 | 192.168.10.5 | 192.168.10.6 | 192.168.1
 ![image](https://user-images.githubusercontent.com/113251856/228701301-97d40d25-c61d-4fe2-bea0-cc8051b6dca7.png)
 ![image](https://user-images.githubusercontent.com/113251856/228911784-daad35a5-10e9-430c-b6b3-fc8701097922.png)
 
-> 
 
 > [Savannah's Notes (Ch.7)](https://github.com/savannahc502/SavC-Champlain-Tech-Journal/wiki/NET-150_SP23)
 
