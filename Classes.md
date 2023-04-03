@@ -114,6 +114,8 @@
 
 [Lab 11-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-11-1)
 
+[Lab 11-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-11-2)
+
 ***
 
 ## Week 12: WLANs
