@@ -116,6 +116,10 @@
 
 [Lab 11-2](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-11-2)
 
+[Quiz Study Guide](https://docs.google.com/document/d/1qkMJKg2CnKlS4vbScnUIHB7xILxF2NCW-_35J6c2-pA/edit)
+
+[Mind Map! ](https://miro.com/app/board/uXjVPmuqXZk=/)
+
 ***
 
 ## Week 12: WLANs
