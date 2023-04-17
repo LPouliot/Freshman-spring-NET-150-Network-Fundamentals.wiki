@@ -134,6 +134,10 @@
 
 ## Week 13: Network Security 11/21 - 11/27
 
+[Quiz Study Guide](https://docs.google.com/document/d/1qkMJKg2CnKlS4vbScnUIHB7xILxF2NCW-_35J6c2-pA/edit)
+
+[Mind Map! ](https://miro.com/app/board/uXjVPmuqXZk=/)
+
 ***
 
 ## Week 14: Network Troubleshooting 11/28 - 12/04
