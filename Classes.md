@@ -134,6 +134,8 @@
 
 ## Week 13: Network Security (Quiz)
 
+[Lab 13-1](https://github.com/LPouliot/Freshman-spring-NET-150-Network-Fundamentals/wiki/Lab-13-1)
+
 [Quiz Study Guide](https://docs.google.com/document/d/1qkMJKg2CnKlS4vbScnUIHB7xILxF2NCW-_35J6c2-pA/edit)
 
 [Mind Map! ](https://miro.com/app/board/uXjVPmuqXZk=/)
