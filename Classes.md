@@ -132,7 +132,7 @@
 
 ***
 
-## Week 13: Network Security 11/21 - 11/27
+## Week 13: Network Security (Quiz)
 
 [Quiz Study Guide](https://docs.google.com/document/d/1qkMJKg2CnKlS4vbScnUIHB7xILxF2NCW-_35J6c2-pA/edit)
 
@@ -140,8 +140,8 @@
 
 ***
 
-## Week 14: Network Troubleshooting 11/28 - 12/04
+## Week 14: Network Troubleshooting (Finals!)
 
 ***
 
-## Week 15: Final Exam
+## Week 15: Final Exam (Finals!)
